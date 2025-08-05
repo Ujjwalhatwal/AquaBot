@@ -1,0 +1,8 @@
+{
+  "name": "AquaBot",
+  "description": "An AI assistant for water conservation and sanitation.",
+  "requestFramePermissions": [
+    "camera",
+    "drive"
+  ]
+}
